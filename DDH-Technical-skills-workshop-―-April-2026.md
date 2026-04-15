@@ -17,7 +17,7 @@ FrameSense is a home-grown DDH-KDL tool, being actively developed by [Geoffroy N
 
 ---
 
-## What you will learn
+## What we will do
 
 Participants can attend in one of two tracks and expect to cover the following:
 
