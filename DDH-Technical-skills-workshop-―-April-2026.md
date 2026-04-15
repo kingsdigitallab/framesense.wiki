@@ -12,7 +12,7 @@
 
 This workshop introduces FrameSense — a modular, command-line tool for processing large video collections. Participants will learn the tool's design principles, follow a live walkthrough using real video data, and (for those with Python experience) learn how to write their own operators.
 
-FrameSense is a home-grown DDH-KDL tool, being actively developed by [Geoffroy Noël](https://www.kcl.ac.uk/people/geoffroy-noel), senior research software engineer at [King's Digital Lab](https://kdl.kcl.ac.uk/), initially to be used in the Sculpting Time with Computers PoC and now being sued in the [Intelligent Systems for Screen Archives (ISSA)](https://www.kcl.ac.uk/research/issa) project. The tool is still evolving, yet its modular design has already proven useful more generally. Participants in this workshop can expect to learn its basic functionality and have the opportunity to contribute to its development road map.
+FrameSense is a home-grown DDH-KDL tool, being actively developed by [Geoffroy Noël](https://www.kcl.ac.uk/people/geoffroy-noel), senior research software engineer at [King's Digital Lab](https://kdl.kcl.ac.uk/), initially to be used in the Sculpting Time with Computers PoC and now being used in the [Intelligent Systems for Screen Archives (ISSA)](https://www.kcl.ac.uk/research/issa) project. The tool is still evolving, yet its modular design has already proven useful more generally. Participants in this workshop can expect to learn its basic functionality and have the opportunity to contribute to its development road map.
 
 
 ---
