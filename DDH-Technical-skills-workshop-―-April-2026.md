@@ -1,7 +1,7 @@
 # FrameSense Workshop — Programme
 
 **Series:** Digital Humanities Technical Skills
-**Date:** 29 April 2026
+**Date:** 5 May 2026
 **Venue:** King's College London
 **Duration:** 2 hours  
 **Facilitators:** Geoffroy Noël · Daniel Chávez Heras
