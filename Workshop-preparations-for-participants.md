@@ -86,7 +86,7 @@ bash test.bash
 
 You will have received a link to a folder called "FrameSense Workshop May 2026". It contains two subfolders, "test_annotations" and "test_collection". Before the workshop download them and copy them into the `workshop/collections` path under your FrameSense instance. You now have two films and metadata for a series of clips (annotations).
 
-**During** our [walk-through](DDH-Technical-skills-workshop-%E2%80%95-May-2026#part-3--guided-walkthrough-with-real-tv-archive-data-35-min--both) will demonstrate a sequence of five operators, one by one.
+**During** our [walk-through](DDH-Technical-skills-workshop-%E2%80%95-May-2026#part-3--guided-walkthrough-with-real-tv-archive-data-35-min--both) we will demonstrate a sequence of five operators, one by one.
 
 The first one is `make_clips_ffmpeg`.
 
