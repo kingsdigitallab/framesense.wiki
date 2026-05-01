@@ -1,10 +1,12 @@
 # General
 
-The workshop assumes confident knowledge of the command line and python scripting. 
+The workshop assumes confident knowledge of the command line, python scripting and package management. 
 
 Some familiarity with Ollama (see below) is advantageous to run video operators that requires a LLM (large language model) or VLM (vision language model).
 
 Many FrameSense operators make use of Docker, so ensuring that it is properly installed and running on your machine is necessary. However direct interactions with Docker shouldn't be needed as FrameSense provides an abstraction over it.
+
+It's advisable to have at least 15GB of space left on your drive due to the size of the input data, LLMs and Docker containers.
 
 # Docker
 
@@ -42,7 +44,37 @@ To list the models downloaded to your computers:
 
 `ollama ls`
 
-TOOO: recommended models for the workshop.
+## Models needed for the workshop
+
+`ollama pull gemma3:4b`
 
 # Framesense
 
+## Installation
+
+1. Clone the FrameSense repository
+
+`git clone https://github.com/kingsdigitallab/framesense`
+
+2. Create a python virtual environment
+
+```bash
+python3 -m venv venv  # or python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+3. Run a series of operators
+
+The command below run a subset of FrameSense operators that will be covered during the workshop.
+The very first time you run an operator, its docker containers will be downloaded and built which may take a few minutes each time.
+If the following command ends with "Test suite completed without errors", you should be all set for the workshop.
+
+```
+cd tests
+bash prep-workshop.bash
+```
+
+## Context
+
+For more information about FrameSense you can check [its readme page](https://github.com/kingsdigitallab/framesense). The workshop will cover those aspects in more details.
