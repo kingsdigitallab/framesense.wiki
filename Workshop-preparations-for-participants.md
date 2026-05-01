@@ -100,7 +100,7 @@ bash test.bash
 ```
 
 or 
-b) run FrameSense directly with additional environment variables to work with our workshop collection:
+b) run FrameSense directly with an additional environment variable that point to our sample collection:
 
 ```bash
 FRAMESENSE_DOTENV_PATH='workshop/.env' python framesense.py make_clips_ffmpeg -f Park 
