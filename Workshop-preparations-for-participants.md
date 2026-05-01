@@ -70,9 +70,16 @@ The command below runs a subset of FrameSense operators that will be covered dur
 The very first time you run an operator, its docker containers will be downloaded and built which may take a few minutes.
 If the following command ends with "Test suite completed without errors", you should be all set for the workshop.
 
-```
+```bash
 cd tests
 bash prep-workshop.bash
+```
+
+If that works you may also try the transcription-related operators:
+
+```bash
+cd tests
+bash test.bash
 ```
 
 ## Context
