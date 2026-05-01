@@ -58,7 +58,7 @@ A complete pipeline run on a prepared dataset, with everyone following along. We
 | 2 | `make_shots_scenedetect` | Segment the clip into shots |
 | 3 | `make_frames_ffmpeg` | Extract key frames from each shot |
 | 4 | `scale_frames_sssabet` | Classify shot scale (close-up, wide, etc.) |
-| 5 | `answer_frames_ollama` | Run a research question against frames using a vision LLM |
+| 5 | `answer_frames_vlm` | Run a research question against frames using a vision LLM |
 
 Along the way we will demonstrate the `-f` filter flag, `--dry-run`, and `-v` verbose mode as safe ways to explore operations before committing them. We will also look at the output folder structure so participants understand where results are written and how they build incrementally.
 
