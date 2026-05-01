@@ -87,27 +87,7 @@ Open discussion: what research questions could FrameSense address in your own wo
 
 **Before the workshop**, all participants must do the following:
 
-### FrameSense
-1. Clone the repository (https://github.com/kingsdigitallab/framesense)
-2. Copy `docs/collections.json` to your data folder and configure paths
-3. Copy `docs/.env` alongside `framesense.py` and set `FRAMESENSE_COLLECTIONS`
-4. Create and activate a Python virtual environment
-5. `pip install -r requirements.txt`
-6. Run `python framesense.py operators` to confirm a working installation
-
-Participants who hit problems should flag them before the workshop, as we will assume everyone has a working copy of FrameSense for the walkthrough.
-
-### Docker
-
-### Ollama
-
-
-## Preparation Checklist
-
-1. FrameSense is correctly installed
-2. Docker is correctly installed
-3. Ollama is correctly installed
-
+[TBD: Geoffroy's minimal example here]
 
 ---
 
