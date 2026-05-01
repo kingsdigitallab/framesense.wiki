@@ -66,8 +66,8 @@ pip install -r requirements.txt
 
 3. Run a series of operators
 
-The command below run a subset of FrameSense operators that will be covered during the workshop.
-The very first time you run an operator, its docker containers will be downloaded and built which may take a few minutes each time.
+The command below runs a subset of FrameSense operators that will be covered during the workshop.
+The very first time you run an operator, its docker containers will be downloaded and built which may take a few minutes.
 If the following command ends with "Test suite completed without errors", you should be all set for the workshop.
 
 ```
