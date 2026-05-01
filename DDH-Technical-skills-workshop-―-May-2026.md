@@ -85,9 +85,7 @@ Open discussion: what research questions could FrameSense address in your own wo
 
 ## Pre-workshop preparation
 
-**Before the workshop**, all participants must do the following:
-
-[TBD: Geoffroy's minimal example here]
+**Before the workshop**, please check the [preparation instructions](Workshop-preparations-for-participants).
 
 ---
 
