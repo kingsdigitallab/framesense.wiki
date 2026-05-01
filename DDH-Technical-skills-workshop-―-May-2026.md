@@ -62,6 +62,8 @@ A complete pipeline run on a prepared dataset, with everyone following along. We
 
 Along the way we will demonstrate the `-f` filter flag, `--dry-run`, and `-v` verbose mode as safe ways to explore operations before committing them. We will also look at the output folder structure so participants understand where results are written and how they build incrementally.
 
+[The instructions page has details on how to run the above operators on one sample video](Workshop-preparations-for-participants#working-with-the-workshop-sample-material)
+
 ### Break *(5 min)*
 
 ### Part 4 — Writing your own operator *(25 min · Geoffroy · Track B focus)*
