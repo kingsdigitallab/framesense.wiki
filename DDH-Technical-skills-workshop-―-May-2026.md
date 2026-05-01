@@ -77,6 +77,8 @@ An introduction to the base `Operator` class and what every custom operator must
 
 Geoffroy will provide a skeleton operator as a starting point. Track B participants will attempt to adapt it during the session, with time for questions. A suggested exercise will be provided in advance (see Preparation section below).
 
+[Suggestions for possible new operators](Suggestions-for-new-operators)
+
 ### Part 5 — Discussion, feedback and next steps *(10 min · Daniel Chávez Heras)*
 
 Open discussion: what research questions could FrameSense address in your own work? What core operators are missing? Known current limitations. How to contribute via the GitHub issue tracker.
