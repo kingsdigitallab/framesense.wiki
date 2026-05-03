@@ -77,9 +77,7 @@ An introduction to the base `Operator` class and what every custom operator must
 - The naming convention and folder structure (`operators/my_operator_name/operator.py`)
 - Atomicity: only persisting valid, complete outputs
 
-Geoffroy will provide a skeleton operator as a starting point. Track B participants will attempt to adapt it during the session, with time for questions. A suggested exercise will be provided in advance (see Preparation section below).
-
-[Suggestions for possible new operators](Suggestions-for-new-operators)
+Geoffroy will provide [a skeleton operator]((https://github.com/kingsdigitallab/framesense/tree/develop/workshop/operators/timecode_clip_ffmpeg)) as a starting point. Track B participants will attempt to adapt it during the session, with time for questions. We have a [few ideas for new operators](Suggestions-for-new-operators) that could be added to FrameSense. We will demonstrate how to build the first operator on that list (time code overlay).
 
 ### Part 5 — Discussion, feedback and next steps *(10 min · Daniel Chávez Heras)*
 
